@@ -194,10 +194,10 @@ p + p { margin-top: 6px; }
 
 /* ---------- COVER LETTER ---------- */
 .page--cover {
-  padding: 13mm 14mm 11mm;
+  padding: 12mm 14mm 10mm;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
 }
 
 .cover__hero {
@@ -236,8 +236,8 @@ p + p { margin-top: 6px; }
 .cover__photos {
   margin-top: 10px;
   display: grid;
-  grid-template-columns: 0.75fr 0.75fr 1.2fr;
-  gap: 10px;
+  grid-template-columns: 0.5fr 0.5fr 1fr;
+  gap: 8px;
   align-items: stretch;
 }
 
@@ -282,10 +282,10 @@ p + p { margin-top: 6px; }
 }
 
 .cover__body {
-  margin-top: 10px;
+  margin-top: 6px;
   display: grid;
   grid-template-columns: 2.2fr 1fr;
-  gap: 18px;
+  gap: 14px;
   flex: 1;
   min-height: 0;
 }
