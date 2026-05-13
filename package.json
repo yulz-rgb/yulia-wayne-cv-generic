@@ -1,0 +1,12 @@
+{
+  "name": "bahamas-estate-application",
+  "version": "1.0.0",
+  "description": "Yulia & Wayne Management Couple Application for Bahamas Estate",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["bahamas", "estate", "application"],
+  "author": "Yulia & Wayne",
+  "license": "ISC"
+}

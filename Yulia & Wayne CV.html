@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1100" />
+<title>Yulia & Wayne — Management Couple Application | Exuma Islands, Bahamas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="image-slot.js"></script>
+<script src="https://unpkg.com/qrious@4.0.2/dist/qrious.min.js"></script>
+</head>
+<body>
+
+<!-- =================================================================
+     Viewer chrome (hidden on print)
+================================================================= -->
+<div class="viewer-chrome" id="chrome">
+  <span style="opacity:.7">Application —</span>
+  <span style="font-weight:600">Bahamas Estate · HU3860</span>
+  <span class="sep"></span>
+  <button onclick="window.print()" class="primary">Print / Save PDF</button>
+  <button onclick="document.getElementById('tweaks-root').dispatchEvent(new CustomEvent('open'))">Settings</button>
+</div>
+
+<div class="deck">
+
+<!-- =================================================================
+     PAGE 01 — JOINT COVER LETTER
+================================================================= -->
+<section class="page page--cover" data-screen-label="01 Cover Letter">
+  <span class="page-label">01 — Letter</span>
+
+  <!-- top meta -->
+  <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+    <div>
+      <div class="eyebrow">A Management Couple Application</div>
+      <div style="font-family:var(--mono); font-size:9.5px; color:var(--ink-muted); margin-top:6px; letter-spacing:.06em;">
+        REF · HU3860 &nbsp;·&nbsp; EXUMA ISLANDS · BAHAMAS &nbsp;·&nbsp; SUBMITTED MAY 2026
+      </div>
+    </div>
+    <div style="text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:4px;">
+    </div>
+  </div>
+
+  <!-- hero -->
+  <div class="cover__hero">
+    <h1 class="cover__title">Yulia<br><span class="amp">&amp;</span> Wayne</h1>
+    <div class="cover__subtitle">
+      <span class="eyebrow ink">Yulia Bates &middot; Wayne Richter</span>
+      <span class="dot"></span>
+      <span class="eyebrow muted">Residential &middot; Yachting &middot; Engineering &middot; Hospitality</span>
+    </div>
+  </div>
+
+  <!-- photos row -->
+  <div class="cover__photos">
+    <img class="portrait portrait--side" src="photo-yulia.jpg" alt="Yulia Bates">
+    <img class="portrait portrait--side" src="photo-wayne.jpg" alt="Wayne Richter">
+    <div class="cover__quote">
+      <div>
+        <div class="mark">&ldquo;</div>
+        <p>We are seeking the exact transition you describe: from rotational yacht life into a rotational, formal estate. The Exumas role reads like a brief we have been training for our entire careers.</p>
+      </div>
+      <div class="attr">— From our letter</div>
+    </div>
+  </div>
+
+  <!-- body grid -->
+  <div class="cover__body">
+    <!-- letter column -->
+    <div class="cover__letter">
+      <div class="meta-row">
+        <span>To the Hutchinsons Team</span>
+        <span>RE · HU3860</span>
+      </div>
+      <h3>A precise match for a rotational estate in the Exumas.</h3>
+
+      <p class="salute">Dear Hutchinsons Team,</p>
+
+      <p>
+        We are writing as a couple genuinely built for this role. Between us we hold
+        <b>eighteen years</b> at the upper end of yachting — Yulia leading interior departments
+        on vessels to 146m, Wayne running engine rooms across Benetti, Sanlorenzo and Perini Navi.
+        Critically, <mark>Wayne spent two and a half years running the engine room of M/Y Halcyon
+        on a full Bahamas and Caribbean charter programme</mark>, on twin <mark>Kohler 65 kW
+        generators</mark> — the same plant your brief specifies.
+      </p>
+
+      <p>
+        Your four essential requirements read almost as if written from our two CVs. Yulia's
+        most recent role as Chief Stewardess / Purser carried weekly payroll, monthly financial
+        reporting, immigration, port clearances, work permits, contractor scheduling and
+        rota management for <b>35+ crew</b>. Wayne's daily work for the past eight years has
+        been Caterpillar &amp; Kohler maintenance, water systems, AV/IT, plumbing, electrical,
+        tender &amp; jet-ski rebuilds — plus a four-year shore career in CCTV, IP networks
+        and access control that translates one-to-one onto a private island.
+      </p>
+
+      <p>
+        We are leaving roles <b>specifically to find a long-term rotational position together</b>.
+        Yulia's last contract was rotational; ours is a partnership built around shared schedules,
+        shared standards, and a quiet, discreet way of working. We have no dependants.
+      </p>
+
+      <p>
+        Attached is one QR code on each CV to a Google Drive containing every certificate,
+        training record and written reference — Captains, Chief Engineers and Chief Stews from
+        every vessel listed. We would be glad to meet the current management couple at your
+        earliest convenience, by video or in person.
+      </p>
+
+      <p class="signoff">With warm regards,</p>
+      <p class="signature">Yulia Bates &nbsp;&amp;&nbsp; Wayne Richter</p>
+    </div>
+
+    <!-- match summary column -->
+    <div class="cover__match">
+      <div class="eyebrow" style="font-size:9px;">The Brief · Mapped</div>
+      <h4>Your essentials, line by line.</h4>
+
+      <div class="essential">
+        <div class="label">01 · Yachting &amp; Management</div>
+        <div class="name">18 yrs combined · vessels to 146m</div>
+        <div class="who">Department heads on private &amp; charter programmes.</div>
+      </div>
+
+      <div class="essential">
+        <div class="label">02 · Fine Dining Service</div>
+        <div class="name">WSET 3 · British Butler Institute</div>
+        <div class="who">Yulia — silver service, formal events for 30–50 VIP guests.</div>
+      </div>
+
+      <div class="essential">
+        <div class="label">03 · Engineering &amp; Facilities</div>
+        <div class="name">Kohler · Caterpillar · Water plant</div>
+        <div class="who">Wayne — twin Kohler 65 kW on M/Y Halcyon, Bahamas, 2.5 yrs.</div>
+      </div>
+
+      <div class="essential">
+        <div class="label">04 · Accounting · Ordering · 10–20 Staff</div>
+        <div class="name">Purser dual-role · 35+ crew payroll</div>
+        <div class="who">Yulia — weekly payroll, work permits, petty cash, credit-card accounting.</div>
+      </div>
+
+      <div class="essential">
+        <div class="label">+ Island Lifestyle</div>
+        <div class="name">Already at home in the Exumas</div>
+        <div class="who">Live contacts on island for jet-ski parts &amp; marine spares.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer contact -->
+  <div class="cover__footer">
+    <div class="cover__contact">
+      <div>
+        <strong>Yulia Bates</strong>
+        +44 7879 309 353 &nbsp;·&nbsp; +971 50 287 0306<br>
+        <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="324b475e5b531c505346574172555f535b5e1c515d5f">[email&#160;protected]</a>
+      </div>
+      <div>
+        <strong>Wayne Richter</strong>
+        +27 71 814 0744 &nbsp;·&nbsp; +1 561 225 0396<br>
+        <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="93e1e6e0e7faf0f5ebd3f4fef2faffbdf0fcfe">[email&#160;protected]</a>
+      </div>
+    </div>
+    <div style="text-align:right; font-family:var(--mono); font-size:8.5px; letter-spacing:.06em; color:var(--ink-muted);">
+      PAGE 01 / 05
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================
+     PAGE 02 — YULIA · CV PAGE 1
+================================================================= -->
+<section class="page page--cv" data-screen-label="02 Yulia CV Page 1">
+  <span class="page-label">02 — Yulia · I</span>
+
+  <!-- sidebar -->
+  <aside class="cv__side">
+    <img class="portrait portrait--side" src="photo-yulia.jpg" alt="Yulia Bates">
+
+    <div>
+      <h2 class="cv__name">Yulia<span class="last">Bates</span></h2>
+      <div class="cv__role">
+        Interior Manager · Chief Stew · Purser
+        <span class="alt">Estate Management — Front of House</span>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <dl class="cv__meta">
+      <dt>Nationality</dt><dd>British / Russian</dd>
+      <dt>Born</dt><dd>9 July 1990</dd>
+      <dt>Languages</dt><dd>English · Russian</dd>
+      <dt>License</dt><dd>Clean UK driving</dd>
+      <dt>STCW</dt><dd>Valid · exp. Dec 2026</dd>
+      <dt>ENG1</dt><dd>Valid · exp. May 2026</dd>
+      <dt>Located</dt><dd>France / UK / UAE</dd>
+      <dt>Available</dt><dd>One week's notice</dd>
+    </dl>
+
+    <h3 class="cv__section-h"><span class="num">01</span>Skills</h3>
+    <div class="cv__skills">
+      <span class="brass">Weekly Payroll</span>
+      <span class="brass">Crew &amp; Staff Mgmt</span>
+      <span class="brass">Work Permits</span>
+      <span class="brass">Petty Cash &amp; CC Accounting</span>
+      <span>Budgeting &amp; Forecasting</span>
+      <span>Inventory · TM · PinPoint</span>
+      <span>Provisioning &amp; Supply Chain</span>
+      <span>Owner Visit Coordination</span>
+      <span>Contractor &amp; Refit QC</span>
+      <span>SOP Development</span>
+      <span>Fine Dining · Silver Service</span>
+      <span>WSET 3 Wines</span>
+      <span>Mixology &amp; Bartending</span>
+      <span>Floristry · Table &amp; Décor</span>
+      <span>MLC Compliance</span>
+      <span>Microsoft Office · IDEA</span>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">02</span>Contact</h3>
+    <dl class="cv__meta">
+      <dt>Mobile</dt><dd>+44 7879 309 353<br><span style="font-size:9px; color:var(--ink-muted);">WhatsApp</span></dd>
+      <dt>Calls</dt><dd>+971 50 287 0306</dd>
+      <dt>Email</dt><dd><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2f565a43464e014d4e5b4a5c6f48424e4643014c4042">[email&#160;protected]</a></dd>
+    </dl>
+  </aside>
+
+  <!-- main -->
+  <main class="cv__main">
+    <header class="cv__header">
+      <div class="eyebrow ink">Yulia Bates &middot; Curriculum Vitae</div>
+      <span class="pg">Page 1 of 2</span>
+    </header>
+
+    <div class="cv__profile">
+      <p>
+        <span class="bold">A versatile, results-driven Interior Manager &amp; Purser</span> with ten years
+        delivering UHNW hospitality and back-of-house operations on yachts to 146m and a private residence in
+        Monaco. Trusted with the financial and administrative engine room — payroll, ordering, scheduling and
+        staff management — while keeping the standards of a formal household visibly perfect.
+      </p>
+    </div>
+
+    <div class="cv__hero-num">
+      <div class="stat"><span class="n">10<em>+</em></span><span class="lbl">Years in<br>UHNW Service</span></div>
+      <div class="stat"><span class="n">35<em>+</em></span><span class="lbl">Crew under<br>direct payroll</span></div>
+      <div class="stat"><span class="n">146<em>m</em></span><span class="lbl">Largest vessel<br>(Lürssen newbuild)</span></div>
+      <div class="stat"><span class="n">7<em>+</em></span><span class="lbl">Newbuild &amp;<br>refit projects</span></div>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">03</span>Experience — selected</h3>
+
+    <!-- Experience 1 -->
+    <article class="xp">
+      <div class="xp__when">
+        Oct 2025 — Apr 2026
+        <span class="now">LAND-BASED</span>
+      </div>
+      <div class="xp__body">
+        <h5>Phoenix Yacht Management · Dubai</h5>
+        <div class="role">Interior Manager · 77m Yacht Major Refit, Singapore</div>
+        <div class="ctx">Multi-location project across shipyard, outfitters and Asian supply chain.</div>
+        <ul>
+          <li><b>Controlled budgets and tracked costs in PinPoint &amp; Excel</b> for the full interior scope — direct precedent for petty cash, ordering and credit-card accounting.</li>
+          <li><b>Procurement &amp; supplier vetting across new regional markets</b> — sourcing, QC, contracts.</li>
+          <li>Oversaw <b>recruitment, coordination and training of interior crew</b> on refit and procurement processes.</li>
+          <li>Managed <b>high-volume FF&amp;E and furniture issues</b> — spec, finishes, build quality, installation, defect resolution.</li>
+          <li>Reported directly to CEO on progress, risk, and performance.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Experience 2 -->
+    <article class="xp">
+      <div class="xp__when">Mar 2025 — Oct 2025</div>
+      <div class="xp__body">
+        <h5>M/Y Vector · 57m Benetti</h5>
+        <div class="role">Chief Stewardess · Private &amp; Charter, 12 pax</div>
+        <ul>
+          <li>Ran the full interior department to consistently exceptional standards.</li>
+          <li>Planned and executed <b>detailed provisioning and preparation for guest trips</b> — analogous to scheduling weekly food &amp; mailboats.</li>
+          <li>Maintained interior and service inventories using TM (inventory management system).</li>
+          <li>Oversaw yard periods, work scheduling, contractor coordination, quality control of completed works.</li>
+          <li>Collaborated with the Captain and HODs to align guest experience with vessel operations.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Experience 3 — PURSER, the big match -->
+    <article class="xp">
+      <div class="xp__when">Aug 2024 — Mar 2025</div>
+      <div class="xp__body">
+        <h5>Project MAB · 44m Westport <span style="font-family:var(--mono); font-size:10px; color:var(--brass-deep);">— Purser dual role</span></h5>
+        <div class="role">Chief Stewardess &amp; Purser · 35 crew on payroll</div>
+        <div class="ctx">A direct rehearsal for the Exuma role: every administrative duty in your brief, side by side with interior leadership.</div>
+        <ul>
+          <li><mark>Weekly payroll, budgeting, invoicing and monthly financial reporting</mark> for 35+ personnel.</li>
+          <li><mark>Coordinated immigration procedures, port clearances and work permits</mark> with shore agents — precisely the Nassau lawyer / expediter workflow you describe.</li>
+          <li>Crew logistics: flights, accommodation, transport for 35+ personnel.</li>
+          <li>Crew records: contracts, certifications, visas, training agreements, leave tracking — full MLC compliance.</li>
+          <li><mark>Petty cash &amp; expense reimbursement, company credit-card accounting</mark>; processed onboard medical cases.</li>
+          <li>Planned and executed provisioning, beach setups, events.</li>
+          <li>Created job lists, rotas and departmental schedules; trained, supervised and appraised the interior team.</li>
+          <li>Oversaw contractor work during refits and yard periods; managed interior inventories and departmental budgets.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+</section>
+
+<!-- =================================================================
+     PAGE 03 — YULIA · CV PAGE 2
+================================================================= -->
+<section class="page page--cv" data-screen-label="03 Yulia CV Page 2">
+  <span class="page-label">03 — Yulia · II</span>
+
+  <!-- sidebar -->
+  <aside class="cv__side">
+    <div>
+      <div class="eyebrow" style="font-size:9px;">Continued</div>
+      <h2 class="cv__name" style="font-size:34px;">Yulia<span class="last">Bates</span></h2>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">04</span>Certifications &amp; Education</h3>
+    <ul class="cv__certs">
+      <li><span class="year">2025</span><span>Leadership &amp; Management — <b>EBS</b></span></li>
+      <li><span class="year">2025</span><span>Cyber Security Awareness</span></li>
+      <li><span class="year">2023</span><span>Medical First Aid — <b>MedAire</b></span></li>
+      <li><span class="year">2022</span><span>Leadership &amp; Management — LH Academy</span></li>
+      <li><span class="year">2021</span><span><b>MTA</b> Superyacht Refit &amp; Newbuilding</span></li>
+      <li><span class="year">2020</span><span>European Bartending Course — 4-wk intensive</span></li>
+      <li><span class="year">2018</span><span><b>WSET Level 3</b> Award in Wines</span></li>
+      <li><span class="year">2017</span><span><b>PYA</b> Crew Interior Training Academy</span></li>
+      <li><span class="year">2015</span><span><b>British Butler Institute</b> — Silver Service, Butler, Mixology, Floristry, Cigar &amp; Tea Service</span></li>
+      <li><span class="year">2013</span><span>BA Communication Studies &amp; Media — Leeds Univ.</span></li>
+      <li><span class="year">2012</span><span>TEFL — Teaching English as a Foreign Language</span></li>
+    </ul>
+
+    <h3 class="cv__section-h"><span class="num">05</span>Strengths for an Island Estate</h3>
+    <div class="cv__skills">
+      <span>Owner-residence experience (Monaco)</span>
+      <span>Discreet, formal household</span>
+      <span>Calm 24/7 service mode</span>
+      <span>Supply chains &amp; remote logistics</span>
+      <span>Contractor &amp; permit coordination</span>
+      <span>Recruitment &amp; rota</span>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">06</span>Profile</h3>
+    <p style="font-size:10px; line-height:1.55; color:var(--ink-soft);">
+      Valued for a <b>calm, discreet presence</b> during new builds, refits and ownership transitions.
+      Committed to delivering thoughtful, high-standard service tailored to diverse cultural expectations
+      and guest preferences. Equally at ease leading a 29-person interior crew or sitting with a Captain
+      to close month-end accounts.
+    </p>
+  </aside>
+
+  <!-- main -->
+  <main class="cv__main">
+    <header class="cv__header">
+      <div class="eyebrow ink">Yulia Bates &middot; Experience cont.</div>
+      <span class="pg">Page 2 of 2</span>
+    </header>
+
+    <!-- Experience 4 -->
+    <article class="xp">
+      <div class="xp__when">Nov 2022 — Mar 2024<br><span style="opacity:.6;">1 yr 5 mo</span></div>
+      <div class="xp__body">
+        <h5>Project Quartz · 146m Lürssen <span style="font-family:var(--mono); font-size:10px; color:var(--brass-deep);">— Newbuild</span></h5>
+        <div class="role">Head Housekeeper · Alseer Marine</div>
+        <div class="ctx">25 guest cabins, full build/refit through to post-launch operations.</div>
+        <ul>
+          <li>Recruited, trained and managed <b>housekeeping &amp; laundry teams of 18 crew</b> — the same scope your estate housekeeping/laundry brief describes.</li>
+          <li><b>Developed and implemented interior SOPs, procedures and checklists</b> from the ground up.</li>
+          <li>Conducted HAT inspections alongside Lürssen, IOCs and the Owner's team.</li>
+          <li>Liaised with interior designers to ensure accurate installation of artwork and finishes.</li>
+          <li>Tracked defects, progress, reports, quotes and final sign-offs using PinPoint.</li>
+          <li>Managed guest and crew supply chains and purchase orders post-launch.</li>
+          <li>Planned leave schedules and managed IPM (interior planned maintenance) routines.</li>
+          <li>Managed shore-based storage, landing reports and cyclical maintenance.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Experience 5 -->
+    <article class="xp">
+      <div class="xp__when">Oct 2020 — Sep 2022<br><span style="opacity:.6;">2 yrs</span></div>
+      <div class="xp__body">
+        <h5>Project Moralis · 125m Elefsis</h5>
+        <div class="role">Head Housekeeper · Hill Robinson</div>
+        <div class="ctx">Private vessel, Middle East, 24/7 service periods of 6+ months, 29 interior crew, 50+ live-on-board guests.</div>
+        <ul>
+          <li>Sustained <b>high-standard service under intense, fast-paced 24/7 conditions</b> — exactly the rhythm of long owner visits.</li>
+          <li>Sourced and liaised with outfitting companies for shipyard projects; supervised contractors and monitored quality of works.</li>
+          <li>Created detailed yard work lists and project plans; assisted with leave planning and recruitment coordination.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Experience 6 — Monaco residence -->
+    <article class="xp">
+      <div class="xp__when">Feb 2016 — Jun 2020<br><span style="opacity:.6;">4 yrs 5 mo</span></div>
+      <div class="xp__body">
+        <h5>Imperial Yachts · Lürssen &amp; Nobiskrug Newbuilds <span style="font-family:var(--mono); font-size:10px; color:var(--brass-deep);">+ Monaco Residence</span></h5>
+        <div class="role">Chief Stewardess · Head of Service</div>
+        <div class="ctx">Mistral 106m · Lightning 140m · Black Shark 77m · Cap D'ail 62m — plus the Owner's private residence in Monaco.</div>
+        <ul>
+          <li><mark>Managed the Owner's private residence in Monaco</mark> — maintenance, staffing, guest operations, procurement. <b>Direct land-based estate precedent.</b></li>
+          <li>Delivered high-level hospitality on board and ashore — provisioning, beach setups, silver service dinners, VIP events for 30+ guests.</li>
+          <li>Supervised external teams of up to 30 workers during yard and project phases.</li>
+          <li>Recruited, trained and scheduled stewardess teams; ran inventory, budgeting, leave tracking and purchasing.</li>
+          <li>Repeated retention within the same ownership and management structure across multiple high-profile projects.</li>
+        </ul>
+      </div>
+    </article>
+
+    <h3 class="cv__section-h" style="margin-top:4px;"><span class="num">07</span>References</h3>
+    <div class="refs">
+      <div class="r"><b>Capt. Ben O'Hara · M/Y Vector</b><span>+44 7540 148 836</span></div>
+      <div class="r"><b>Capt. George Koklanakis · Project MAB</b><span>+44 7814 082 255</span></div>
+      <div class="r"><b>Meeli Lepik · Interior Mgr · Quartz</b><span>+372 520 5744</span></div>
+      <div class="r"><b>Capt. Craig Thurlbourn · Moralis</b><span>+44 7540 195 694</span></div>
+      <div class="r"><b>Elke Kramer · Chief Stew · Moralis</b><span>+31 625 120 745</span></div>
+      <div class="r"><b>Capt. Regan Masters · Imperial Yachts</b><span>+64 22 392 5375</span></div>
+    </div>
+
+    <!-- QR docs strip -->
+    <div class="docs">
+      <canvas class="qr" data-qr="yulia"></canvas>
+      <div>
+        <h6>Full dossier — certificates &amp; written references.</h6>
+        <p>Every certificate, training record and written reference from each Captain, Chief Stewardess and Interior Manager listed above. Scan or visit the URL.</p>
+        <div class="scan">Scan · or open the link below</div>
+        <div style="font-family:var(--mono); font-size:8.5px; color:var(--brass); margin-top:3px; word-break:break-all;" data-qr-url-display="yulia">drive.google.com/yulia-bates-dossier</div>
+      </div>
+    </div>
+  </main>
+</section>
+
+<!-- =================================================================
+     PAGE 04 — WAYNE · CV PAGE 1
+================================================================= -->
+<section class="page page--cv" data-screen-label="04 Wayne CV Page 1">
+  <span class="page-label">04 — Wayne · I</span>
+
+  <aside class="cv__side">
+    <img class="portrait portrait--side" src="photo-wayne.jpg" alt="Wayne Richter">
+
+    <div>
+      <h2 class="cv__name">Wayne<span class="last">Richter</span></h2>
+      <div class="cv__role">
+        Engineer · Facilities · Maintenance
+        <span class="alt">Estate Management — Back of House</span>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <dl class="cv__meta">
+      <dt>Nationality</dt><dd>South African</dd>
+      <dt>Born</dt><dd>15 March 1990</dd>
+      <dt>Languages</dt><dd>English</dd>
+      <dt>Visas</dt><dd>B1/B2 · exp. May 2032</dd>
+      <dt>Disch. Book</dt><dd>Maltese &amp; South African</dd>
+      <dt>ENG1</dt><dd>Valid · exp. Sept 2026</dd>
+      <dt>STCW</dt><dd>Valid · exp. Mar 2027</dd>
+      <dt>Located</dt><dd>UAE</dd>
+    </dl>
+
+    <h3 class="cv__section-h"><span class="num">01</span>Technical Skills</h3>
+    <div class="cv__skills">
+      <span class="brass">Kohler Generators</span>
+      <span class="brass">Caterpillar Engines</span>
+      <span class="brass">Water Maker Plant</span>
+      <span class="brass">Jet Ski · Tender Maint.</span>
+      <span class="brass">PWC Instructor</span>
+      <span>Mechanical · Fitting &amp; Turning</span>
+      <span>Fabricating &amp; Welding</span>
+      <span>Plumbing &amp; Pumps</span>
+      <span>Electrical · AC/DC</span>
+      <span>AV/IT · Crestron · Starlink</span>
+      <span>CCTV · IP Networks · Access Ctrl</span>
+      <span>HVAC &amp; Refrigeration</span>
+      <span>Refit &amp; Yard Period Mgmt</span>
+      <span>PMS &amp; Inventories</span>
+      <span>Basic Carpentry</span>
+      <span>Drone &amp; Videography</span>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">02</span>Contact</h3>
+    <dl class="cv__meta">
+      <dt>Mobile</dt><dd>+27 71 814 0744</dd>
+      <dt>US Cell</dt><dd>+1 561 225 0396</dd>
+      <dt>Email</dt><dd><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="fa888f898e93999c82ba9d979b9396d4999597">[email&#160;protected]</a></dd>
+    </dl>
+  </aside>
+
+  <main class="cv__main">
+    <header class="cv__header">
+      <div class="eyebrow ink">Wayne Richter &middot; Curriculum Vitae</div>
+      <span class="pg">Page 1 of 2</span>
+    </header>
+
+    <div class="cv__profile">
+      <p>
+        <span class="bold">A yacht engineer for eight years across Benetti, Sanlorenzo and Perini Navi,</span>
+        with two and a half of those years running an active charter programme in <em>the Bahamas and
+        Caribbean on twin Kohler 65 kW generators</em> — the same plant your role specifies. Equally
+        comfortable on Caterpillar mains, AV/IT, refrigeration, plumbing, fabrication, tenders and jet skis.
+        Calm under pressure; proactive in maintenance, troubleshooting and upgrades.
+      </p>
+    </div>
+
+    <div class="cv__hero-num">
+      <div class="stat"><span class="n">8<em>+</em></span><span class="lbl">Yacht engine-room<br>years</span></div>
+      <div class="stat"><span class="n">2.5<em></em></span><span class="lbl">Yrs in the<br>Bahamas / Carib.</span></div>
+      <div class="stat"><span class="n">4<em></em></span><span class="lbl">Vessels<br>34–57 m</span></div>
+      <div class="stat"><span class="n">10k<em></em></span><span class="lbl">Hour Kohler<br>overhaul lead</span></div>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">03</span>Maritime Experience</h3>
+
+    <!-- Experience 1 — Vector -->
+    <article class="xp">
+      <div class="xp__when">
+        Feb 2025 — Present
+        <span class="now">CURRENT</span>
+      </div>
+      <div class="xp__body">
+        <h5>M/Y Vector · 57m Benetti</h5>
+        <div class="role">2nd Engineer · Private · 15 crew</div>
+        <div class="ctx">Caterpillar C32 Acert mains &amp; C9 generators. CE: Bartosz Brzozowski.</div>
+        <ul>
+          <li>Extensive yard period at DMC — <b>AC lagging, deckhead reinstalls</b>, full pre-sale survey readiness.</li>
+          <li>Weekly routine checks, servicing and ER watchkeeping; PMS updates.</li>
+          <li><b>Installed FLIR cameras and Starlink systems</b>; AV / electrical troubleshooting throughout the vessel.</li>
+          <li>Conducted tender and jet-ski maintenance.</li>
+          <li>Supported operational upgrades and maintained vessel readiness at a high operational tempo.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Experience 2 — HALCYON / BAHAMAS — the headline match -->
+    <article class="xp" style="background: linear-gradient(180deg, var(--shell) 0%, transparent 100%); padding: 10px 12px; margin: 4px -12px;">
+      <div class="xp__when">May 2022 — Nov 2024<br><span style="opacity:.6;">2 yrs 6 mo</span></div>
+      <div class="xp__body">
+        <h5 style="display:flex; align-items:center; gap:8px;">
+          M/Y Halcyon · 34m Sanlorenzo SD112
+          <span style="font-family:var(--mono); font-size:9px; background:var(--brass); color:var(--ink); padding:2px 7px; border-radius:2px; letter-spacing:.1em;">BAHAMAS · KOHLER</span>
+        </h5>
+        <div class="role">Engineer (sole / lead) · Private &amp; Charter · 7 crew</div>
+        <div class="ctx">Caterpillar C32 Acert mains &amp; <b>dual Kohler 65 kW generators</b>. Captains Richard Harpur &amp; Ben Steppens.</div>
+        <ul>
+          <li><mark>Completed extensive generator and main-engine overhauls — full 10,000-hour services on the Kohler plant.</mark></li>
+          <li><mark>Supported a smooth charter programme across The Bahamas and Caribbean</mark> — including the Exuma Islands.</li>
+          <li>Weekly routine checks, servicing and watchkeeping; maintained and repaired AV/IT, AC and electrical systems throughout.</li>
+          <li>Tender and Sea-Doo maintenance — including the kind of jet-ski rebuilds your brief lists.</li>
+          <li>Assisted during yard periods and flag survey preparations; built local contacts on the islands for spares.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Experience 3 — Norfolk Star -->
+    <article class="xp">
+      <div class="xp__when">Feb 2021 — Sep 2021<br><span style="opacity:.6;">8 mo</span></div>
+      <div class="xp__body">
+        <h5>S/Y Norfolk Star · 37m Perini Navi</h5>
+        <div class="role">Sole Engineer · Commercial · 5 crew</div>
+        <div class="ctx">Volvo Penta main &amp; dual <b>Kohler 55 kW</b> generators. Cpt. Damien Dempsey.</div>
+        <ul>
+          <li><b>Sole engineer</b> on a refitted classic Perini Navi — directly comparable to running the engineering side of a small estate solo.</li>
+          <li><mark>Replaced black/grey water pumps, refrigeration units and the chiller plant</mark>; fault-found vacuum systems and refrigeration leaks.</li>
+          <li>Prepared vessel for and completed Atlantic crossing to Palma; oversaw winter works and maintenance in Palma and Sardinia.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+</section>
+
+<!-- =================================================================
+     PAGE 05 — WAYNE · CV PAGE 2
+================================================================= -->
+<section class="page page--cv" data-screen-label="05 Wayne CV Page 2">
+  <span class="page-label">05 — Wayne · II</span>
+
+  <aside class="cv__side">
+    <div>
+      <div class="eyebrow" style="font-size:9px;">Continued</div>
+      <h2 class="cv__name" style="font-size:34px;">Wayne<span class="last">Richter</span></h2>
+    </div>
+
+    <h3 class="cv__section-h"><span class="num">04</span>Certifications &amp; Tickets</h3>
+    <ul class="cv__certs">
+      <li><span class="year">—</span><span><b>AEC 1 + 2</b> Approved Engine Course</span></li>
+      <li><span class="year">—</span><span>Small Vessel Engineer (SV) — <em>in progress</em>, training record book underway</span></li>
+      <li><span class="year">—</span><span>Yacht Rating</span></li>
+      <li><span class="year">—</span><span><b>PWC + Instructor</b></span></li>
+      <li><span class="year">—</span><span>Power Boat Level 2</span></li>
+      <li><span class="year">—</span><span><b>PADI Open Water Diver</b></span></li>
+      <li><span class="year">2027</span><span>STCW 2010 · exp. Mar 2027</span></li>
+      <li><span class="year">—</span><span>Proficiency in Designated Security Duties</span></li>
+    </ul>
+
+    <h3 class="cv__section-h"><span class="num">05</span>Match — Island Engineering Brief</h3>
+    <div class="cv__skills">
+      <span class="brass">Kohler plant</span>
+      <span class="brass">Water maker plant</span>
+      <span class="brass">Jet skis · 3 boats</span>
+      <span>Golf-cart repair</span>
+      <span>Plumbing &amp; appliances</span>
+      <span>Spare-parts inventory</span>
+      <span>Equipment inventories</span>
+      <span>Irrigation &amp; fire systems</span>
+    </div>
+    <p style="font-size:9.5px; line-height:1.5; color:var(--ink-soft); margin-top:8px;">
+      Every line item in the engineering brief is covered by recent hands-on experience.
+      Personal hobby work — <b>building a 1974 Land Rover Forward Control overland camper</b> — keeps
+      mechanical, electrical and fabrication skills sharp outside of work.
+    </p>
+
+    <h3 class="cv__section-h"><span class="num">06</span>Hobbies</h3>
+    <p style="font-size:10px; line-height:1.55; color:var(--ink-soft);">
+      Property development &amp; sustainable-energy research · drone &amp; videography ·
+      fishing, kitesurfing, diving and ocean sports — all part of an island lifestyle we both
+      genuinely look forward to.
+    </p>
+  </aside>
+
+  <main class="cv__main">
+    <header class="cv__header">
+      <div class="eyebrow ink">Wayne Richter &middot; Experience cont.</div>
+      <span class="pg">Page 2 of 2</span>
+    </header>
+
+    <!-- Experience 4 — Blue Night -->
+    <article class="xp">
+      <div class="xp__when">Jan 2020 — Feb 2021<br><span style="opacity:.6;">1 yr 1 mo</span></div>
+      <div class="xp__body">
+        <h5>M/Y Blue Night · 50m Benetti</h5>
+        <div class="role">2nd Engineer · Private · 11 crew</div>
+        <div class="ctx">MTU 396 TE94 mains &amp; Northern Lights generators. CE: Yanni Papadopoulos.</div>
+        <ul>
+          <li>Completed generator services, Alfa Laval maintenance and water-pump rebuilds.</li>
+          <li><b>Installed a new Crestron AV system throughout the vessel</b> — comparable to whole-house smart-control installs on an estate.</li>
+          <li>Gearbox inspections, oil changes, plumbing and electrical repairs.</li>
+          <li>Assisted Chief Engineer with PMS and daily engine-room routines.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- SHORE-BASED — directly relevant to estate facilities -->
+    <h3 class="cv__section-h"><span class="num">07</span>Shore-Based Experience</h3>
+
+    <article class="xp">
+      <div class="xp__when">Feb 2013 — Dec 2016<br><span style="opacity:.6;">4 yrs</span></div>
+      <div class="xp__body">
+        <h5>ITEC East Cape · Technician</h5>
+        <div class="role">Facilities · Security · Networks</div>
+        <div class="ctx">Four years of shore-based facilities work — directly transferable to a private island estate.</div>
+        <ul>
+          <li><b>AC/DC power circuits, access control and clocking systems</b> — exactly the building-systems blend a 32-acre estate runs on.</li>
+          <li>Installed and maintained <b>audio-visual, CCTV and IP camera networks</b>.</li>
+          <li>Fault diagnosis and repair across networked building infrastructure — the same problem-solving discipline applied to island generators, irrigation, fire systems and AV.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Why this role -->
+    <h3 class="cv__section-h"><span class="num">08</span>Why Exuma — From My Side</h3>
+    <p style="font-size:10.5px; line-height:1.6; color:var(--ink-soft);">
+      I already know the islands. After two and a half years running Halcyon's engine room on Bahamas and
+      Caribbean charters, I have <b>live contacts on the islands</b> for jet-ski parts, marine spares and
+      reliable trades. I'm comfortable being the engineer who can effect a quick repair when needed — and
+      equally comfortable coordinating the right contractor when a longer job demands it. The job description
+      lines up almost one-to-one with my last ten years.
+    </p>
+
+    <h3 class="cv__section-h" style="margin-top:4px;"><span class="num">09</span>References</h3>
+    <div class="refs">
+      <div class="r"><b>Bartosz Brzozowski · CE · M/Y Vector</b><span>+44 751 434 0630</span></div>
+      <div class="r"><b>Capt. Richard Harpur · M/Y Halcyon</b><span>+27 71 890 2677</span></div>
+      <div class="r"><b>Capt. Ben Steppens · M/Y Halcyon</b><span>+1 954 505 9504</span></div>
+      <div class="r"><b>Capt. Damien Dempsey · Norfolk Star</b><span>+34 619 425 868</span></div>
+      <div class="r"><b>Yanni Papadopoulos · CE · Blue Night</b><span>+44 7776 590 402</span></div>
+      <div class="r"><b>Written references available on request</b><span>full set in dossier link below</span></div>
+    </div>
+
+    <!-- QR docs strip -->
+    <div class="docs">
+      <canvas class="qr" data-qr="wayne"></canvas>
+      <div>
+        <h6>Full dossier — tickets, training records &amp; written references.</h6>
+        <p>AEC 1+2 certificate, STCW, ENG1, training record book, PWC Instructor, written references from every Captain and Chief Engineer listed.</p>
+        <div class="scan">Scan · or open the link below</div>
+        <div style="font-family:var(--mono); font-size:8.5px; color:var(--brass); margin-top:3px; word-break:break-all;" data-qr-url-display="wayne">drive.google.com/wayne-richter-dossier</div>
+      </div>
+    </div>
+  </main>
+</section>
+
+</div>
+
+<!-- =================================================================
+     Tweaks panel root + scripts
+================================================================= -->
+<div id="tweaks-root"></div>
+
+<!-- React + Babel for Tweaks panel -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks.jsx"></script>
+
+<!-- speaker notes (none, but keeps consistency) -->
+</body>
+</html>
