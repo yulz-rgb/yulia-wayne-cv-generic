@@ -333,6 +333,7 @@ p + p { margin-top: 6px; }
   font-size: 20px;
   color: var(--ink);
   margin-top: 1px;
+  margin-bottom: 24px;
 }
 
 .cover__match {
