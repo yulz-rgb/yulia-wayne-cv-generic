@@ -194,41 +194,16 @@ p + p { margin-top: 2px; }
 
 /* ---------- COVER LETTER ---------- */
 .page--cover {
-  padding: 10mm 12mm 10mm;
+  padding: 10mm 12mm 8mm;
   display: flex;
   flex-direction: column;
-  gap: 4mm;
+  gap: 3mm;
 }
 
 .cover__hero {
   position: relative;
   padding-top: 0;
-  padding-bottom: 3mm;
-}
-
-.cover__contact-header {
-  margin-top: 6px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  font-size: 9px;
-  line-height: 1.4;
-  color: var(--ink-soft);
-}
-
-.cover__contact-header div {
-  display: block;
-}
-
-.cover__contact-header strong {
-  color: var(--ink);
-  font-weight: 600;
-  margin-right: 2px;
-}
-
-.cover__contact-header a {
-  color: var(--brass-deep);
-  text-decoration: none;
+  padding-bottom: 2mm;
 }
 
 .cover__contact-brief {
@@ -294,14 +269,6 @@ p + p { margin-top: 2px; }
   align-items: stretch;
 }
 
-.cover__photos-inline {
-  margin: 0 0 1mm 0;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-  align-items: stretch;
-}
-
 .cover__photos-inline img {
   width: 100%;
   aspect-ratio: 3 / 4;
@@ -309,12 +276,10 @@ p + p { margin-top: 2px; }
   border: 1px solid var(--hairline);
   border-radius: 6px;
   box-shadow: 0 8px 16px -4px rgba(14, 35, 48, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.15);
-  object-fit: contain;
-  padding: 4px;
 }
 
 .cover__body {
-  margin-top: 0;
+  margin-top: 1mm;
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 8px;
@@ -325,7 +290,7 @@ p + p { margin-top: 2px; }
 .cover__letter {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 .cover__letter .meta-row {
   display: flex;
@@ -475,10 +440,10 @@ p + p { margin-top: 2px; }
 
 /* ---------- CV PAGES ---------- */
 .page--cv {
-  padding: 12mm 13mm 12mm;
+  padding: 12mm 13mm 11mm;
   display: grid;
   grid-template-columns: 60mm 1fr;
-  gap: 9mm;
+  gap: 8mm;
 }
 
 /* sidebar */
@@ -493,9 +458,6 @@ p + p { margin-top: 2px; }
   aspect-ratio: 3 / 4;
   background: white;
   border: 1px solid var(--hairline);
-  border-radius: 8px;
-  object-fit: contain;
-  padding: 3px;
 }
 
 .cv__name {
@@ -897,14 +859,13 @@ image-slot {
 .portrait {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  object-position: 50% 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
   display: block;
   background: white;
   border: 1px solid var(--hairline);
   border-radius: 8px;
   box-shadow: 0 8px 16px -4px rgba(14, 35, 48, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.15);
-  padding: 3px;
 }
 .portrait--side {
   aspect-ratio: 4 / 5;
