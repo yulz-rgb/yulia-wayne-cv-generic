@@ -194,24 +194,26 @@ p + p { margin-top: 6px; }
 
 /* ---------- COVER LETTER ---------- */
 .page--cover {
-  padding: 12mm 14mm 10mm;
+  padding: 14mm 16mm 12mm;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 12mm;
 }
 
 .cover__hero {
   position: relative;
-  padding-top: 3mm;
+  padding-top: 2mm;
+  padding-bottom: 4mm;
 }
 
 .cover__title {
   font-family: var(--serif);
-  font-size: 48px;
+  font-size: 52px;
   font-weight: 400;
-  line-height: 1.1;
-  letter-spacing: -0.015em;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
   color: var(--ink);
+  margin-bottom: 2mm;
 }
 .cover__title .amp {
   font-style: italic;
@@ -234,10 +236,11 @@ p + p { margin-top: 6px; }
 }
 
 .cover__photos {
-  margin-top: 4px;
+  margin-top: 2mm;
+  margin-bottom: 3mm;
   display: grid;
   grid-template-columns: 0.32fr 0.32fr 0.65fr;
-  gap: 6px;
+  gap: 8px;
   align-items: stretch;
 }
 
@@ -282,10 +285,10 @@ p + p { margin-top: 6px; }
 }
 
 .cover__body {
-  margin-top: 2px;
+  margin-top: 1mm;
   display: grid;
   grid-template-columns: 2.2fr 1fr;
-  gap: 12px;
+  gap: 16px;
   flex: 1;
   min-height: 0;
 }
@@ -293,7 +296,7 @@ p + p { margin-top: 6px; }
 .cover__letter {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 7px;
 }
 .cover__letter .meta-row {
   display: flex;
@@ -338,22 +341,23 @@ p + p { margin-top: 6px; }
 
 .cover__match {
   background: var(--paper-tint);
-  padding: 12px 13px 11px;
+  padding: 14px 14px 12px;
   border: 1px solid var(--hairline);
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 8px;
 }
 .cover__match h4 {
   font-family: var(--serif);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
-  line-height: 1.1;
+  line-height: 1.2;
   color: var(--ink);
+  margin-bottom: 2px;
 }
 .cover__match .essential {
   border-top: 1px solid var(--hairline);
-  padding-top: 5px;
+  padding-top: 7px;
 }
 .cover__match .essential:first-of-type { border-top: none; padding-top: 0; }
 .cover__match .essential .label {
@@ -377,11 +381,12 @@ p + p { margin-top: 6px; }
 
 .cover__footer {
   margin-top: auto;
-  padding-top: 8px;
+  padding-top: 12px;
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   gap: 16px;
+  border-top: 1px solid var(--hairline);
 }
 .cover__contact {
   display: flex;
